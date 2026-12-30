@@ -1,0 +1,28 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "IncidentDenyAIInvocation",
+      "Effect": "Deny",
+      "Action": [
+        "bedrock:InvokeModel",
+        "bedrock:InvokeModelWithResponseStream",
+        "bedrock:InvokeAgent",
+        "bedrock:InvokeInlineAgent",
+        "bedrock:InvokeFlow",
+        "bedrock:Retrieve",
+        "bedrock:RetrieveAndGenerate",
+        "bedrock:CallWithBearerToken",
+        "bedrock-mantle:CreateInference",
+        "bedrock-mantle:CallWithBearerToken",
+        "bedrock-agentcore:InvokeAgentRuntime*",
+        "bedrock-agentcore:InvokeGateway",
+        "bedrock-agentcore:InvokeHarness",
+        "bedrock-agentcore:InvokeCodeInterpreter",
+        "bedrock-agentcore:StartCodeInterpreterSession",
+        "bedrock-agentcore:StartBrowserSession"
+      ],
+      "Resource": "*"
+    }
+  ]
+}

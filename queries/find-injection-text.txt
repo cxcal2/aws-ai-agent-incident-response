@@ -1,0 +1,3 @@
+fields @timestamp, identity.arn, modelId, requestId
+| filter @message like /SUSPICIOUS TEXT/
+| sort @timestamp asc

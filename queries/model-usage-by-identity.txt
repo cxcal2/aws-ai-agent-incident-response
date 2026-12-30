@@ -1,0 +1,5 @@
+stats count(*) as calls,
+      sum(input.inputTokenCount) as inputTokens,
+      sum(output.outputTokenCount) as outputTokens
+  by identity.arn, modelId
+| sort inputTokens desc
