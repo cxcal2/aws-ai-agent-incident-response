@@ -44,3 +44,7 @@ aws iam put-role-policy --role-name ROLE --policy-name IncidentQuarantine \
 ```
 
 Before removing the quarantine, set the current UTC time (such as `2026-01-01T00:00:00Z`) in `revoke-older-sessions.json` and attach it as a separate policy. Otherwise, stolen credentials that have not expired work again.
+
+## License
+
+[MIT](LICENSE)
